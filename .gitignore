@@ -1,0 +1,14 @@
+# 제공받은 데이터는 공개하지 않는다
+data/*
+!data/README.md
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.docx
+*.pptx
+*.pdf
+.ipynb_checkpoints/
+__pycache__/
+.venv/
